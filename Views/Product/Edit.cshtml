@@ -1,0 +1,46 @@
+﻿@model ProductApp.Models.Product
+@{
+    ViewData["title"] = "Edit";
+}
+
+
+
+<h1>Edit</h1>
+
+<h4>Product</h4>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="Edit">
+            <input type="hidden" asp-for="ProductId" />
+            <div class="form-group">
+                <label asp-for="ProductName" class="control-label"></label>
+                <input asp-for="ProductName" class="form-control" />
+                
+            </div>
+            <div class="form-group">
+                <label asp-for="Price" class="control-label"></label>
+                <input asp-for="Price" class="form-control" />
+            </div>
+            <div class="form-group">
+                <label asp-for="ProductDescription" class="control-label"></label>
+                <input asp-for="ProductDescription" class="form-control" />
+            </div>
+            <div class="form-group">
+                <label asp-for="productcategory" class="control-label"></label>
+                <input asp-for="productcategory" class="form-control" />
+            </div>
+
+            <div class="form-group">
+
+                <label asp-for="ImageUrl" class="control-label"></label>
+                <img src="~/Images/@Model.ImageUrl" alt="Product Image" />
+                <input  type="file" name="selectedfile" class="form-control" /> 
+            </div>
+
+            <div class="form-group">
+                <input type="submit" value="Save" class="btn btn-primary" />
+            </div>
+        </form>
+    </div>
+</div>

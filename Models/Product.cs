@@ -1,4 +1,6 @@
-﻿namespace ProductApp.Models
+﻿using System.ComponentModel.DataAnnotations.Schema;
+
+namespace ProductApp.Models
 {
     public class Product
     {
@@ -8,6 +10,10 @@
         public string ProductDescription { get; set; }
         public string productcategory { get; set; }
 
+        [NotMapped]
+        public IFormFile Imagefile { get; set; }
+
+        public string ImageUrl { get; set; }
 
     }
 }
